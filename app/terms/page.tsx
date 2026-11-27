@@ -170,7 +170,7 @@ export default function TermsPage() {
             href="mailto:alfifebriawan20@gmail.com"
             className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
           >
-            alfifebriawan20@gmail.com
+            alfifebriawan4@gmail.com
           </a>
           .
         </p>
