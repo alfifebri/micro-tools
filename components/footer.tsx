@@ -4,6 +4,7 @@ import { TerminalIcon } from "@/components/icons";
 const productLinks = [
   { href: "/tools", label: "All tools" },
   { href: "/about", label: "About us" },
+  { href: "/contact", label: "Contact" },
 ];
 
 const toolLinks = [
@@ -18,7 +19,7 @@ const toolLinks = [
 ];
 
 const legalLinks = [
-  { href: "/privacy", label: "Privacy Policy" },
+  { href: "/privacy-policy", label: "Privacy Policy" },
   { href: "/terms", label: "Terms of Service" },
 ];
 

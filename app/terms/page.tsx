@@ -21,7 +21,7 @@ export default function TermsPage() {
           &quot;we&quot;, &quot;us&quot;), you agree to be bound by these Terms
           of Service and our{" "}
           <Link
-            href="/privacy"
+            href="/privacy-policy"
             className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
           >
             Privacy Policy
@@ -167,10 +167,10 @@ export default function TermsPage() {
         <p>
           Questions about these terms? Email{" "}
           <a
-            href="mailto:hello@micro.tools"
+            href="mailto:alfifebriawan20@gmail.com"
             className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
           >
-            hello@micro.tools
+            alfifebriawan20@gmail.com
           </a>
           .
         </p>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { ToolGuideSection } from "@/components/tool-guide";
 import { ToolPageHeader } from "@/components/tool-page-header";
+import { toolGuides } from "@/lib/tool-guides";
 import { tools } from "@/lib/tools";
 import { MarkdownPreviewerClient } from "./markdown-previewer-client";
 
@@ -16,6 +18,7 @@ export default function MarkdownPreviewerPage() {
     <div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
       <ToolPageHeader tool={tool} />
       <MarkdownPreviewerClient />
+      <ToolGuideSection guide={toolGuides[tool.slug]} />
     </div>
   );
 }

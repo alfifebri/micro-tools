@@ -5,7 +5,7 @@ import { ContentPage, ContentSection } from "@/components/content-page";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "micro.tools is a free, focused collection of developer utilities built to help you work faster with zero friction.",
+    "dev-utilities.vercel.app is a lightweight, build-in-public collection of browser-based developer micro-tools.",
 };
 
 const toolsList = [
@@ -20,8 +20,24 @@ export default function AboutPage() {
     <ContentPage
       eyebrow="About"
       title="Tools for developers who would rather be building."
-      description="micro.tools is a free, independent collection of focused utilities. It exists for one reason: to help developers work faster, with no accounts, no paywalls, and no unnecessary steps in the way."
+      description="dev-utilities.vercel.app is a lightweight collection of browser-based micro-tools built for everyday web development tasks. The goal is simple: provide fast, focused utilities without forcing sign-ups, bloated menus, or unnecessary server round-trips."
     >
+      <ContentSection title="About dev-utilities">
+        <p>
+          dev-utilities.vercel.app is a lightweight collection of browser-based
+          micro-tools built for everyday web development tasks. The goal is
+          simple: provide fast, focused utilities without forcing sign-ups,
+          bloated menus, or unnecessary server round-trips.
+        </p>
+        <p>
+          Built as an ongoing build-in-public project, tools are designed to run
+          client-side whenever possible so small tasks—like formatting JSON,
+          converting JSON to TypeScript, encoding Base64, inspecting JWT claims,
+          generating UUIDs, checking color contrast, previewing Markdown, or
+          creating QR codes—stay quick and straightforward.
+        </p>
+      </ContentSection>
+
       <ContentSection title="Our mission">
         <p>
           Developers spend enough time switching between tabs, wrestling with
@@ -88,7 +104,7 @@ export default function AboutPage() {
           unobtrusive advertising, which keeps the tools free without turning
           your data into the product. You can read exactly how that works in our{" "}
           <Link
-            href="/privacy"
+            href="/privacy-policy"
             className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
           >
             Privacy Policy
@@ -99,11 +115,18 @@ export default function AboutPage() {
           Have a suggestion for a tool or found a bug? We would like to hear
           about it at{" "}
           <a
-            href="mailto:hello@micro.tools"
+            href="mailto:alfifebriawan20@gmail.com"
             className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
           >
-            hello@micro.tools
-          </a>
+            alfifebriawan20@gmail.com
+          </a>{" "}
+          or through the{" "}
+          <Link
+            href="/contact"
+            className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+          >
+            Contact page
+          </Link>
           .
         </p>
       </ContentSection>
