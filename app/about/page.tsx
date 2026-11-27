@@ -115,10 +115,10 @@ export default function AboutPage() {
           Have a suggestion for a tool or found a bug? We would like to hear
           about it at{" "}
           <a
-            href="mailto:alfifebriawan20@gmail.com"
+            href="mailto:alfifebriawan4@gmail.com"
             className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
           >
-            alfifebriawan20@gmail.com
+            alfifebriawan4@gmail.com
           </a>{" "}
           or through the{" "}
           <Link

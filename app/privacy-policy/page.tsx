@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "How dev-utilities.vercel.app handles data. Our tools run in your browser and never store your payloads.",
 };
 
-const contactEmail = "alfifebriawan20@gmail.com";
+const contactEmail = "alfifebriawan4@gmail.com";
 
 export default function PrivacyPolicyPage() {
   return (
